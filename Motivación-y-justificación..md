@@ -1,1 +1,0 @@
-#motivacion y justificacion
